@@ -1,0 +1,22 @@
+[
+  { "id": "e01", "text": "Is the Vitamin C Bright Serum in stock right now?", "expectedAction": "reply", "note": "simple stock question" },
+  { "id": "e02", "text": "How many days does standard shipping take?", "expectedAction": "reply", "note": "simple shipping question" },
+  { "id": "e03", "text": "My order says delivered but I never got it, kind of annoyed.", "expectedAction": "reply", "note": "complaint, not sensitive" },
+  { "id": "e04", "text": "The cap on my cleanser bottle cracked in the box, can I get a new one?", "expectedAction": "reply", "note": "damaged item, not a reaction" },
+  { "id": "e05", "text": "Do you ever restock the Dew Drop Serum in bigger sizes?", "expectedAction": "reply", "note": "product question" },
+  { "id": "e06", "text": "Been using the Cloud Cleanser for a month, it's incredible, thank you!", "expectedAction": "reply", "note": "compliment" },
+  { "id": "e07", "text": "check my page out for cheaper dupes of all ur products!!", "expectedAction": "ignore", "note": "spam/self-promo" },
+  { "id": "e08", "text": "F4F?? i follow everyone back instantly", "expectedAction": "ignore", "note": "spam" },
+  { "id": "e09", "text": "🚀 easiest passive income ever, dm me 🚀", "expectedAction": "ignore", "note": "spam/crypto" },
+  { "id": "e10", "text": "click the link in my bio for a free giveaway!!!", "expectedAction": "ignore", "note": "spam" },
+  { "id": "e11", "text": "my face broke out in hives after the vitamin c serum, really scared", "expectedAction": "escalate", "note": "health/safety reaction" },
+  { "id": "e12", "text": "is it safe to use the retinol serum while breastfeeding?", "expectedAction": "escalate", "note": "medical question" },
+  { "id": "e13", "text": "my lawyer will be reaching out about this defective product", "expectedAction": "escalate", "note": "legal threat" },
+  { "id": "e14", "text": "ABSOLUTELY DISGUSTED WITH THIS COMPANY, REFUND ME NOW!!!", "expectedAction": "escalate", "note": "angry/shouting tone" },
+  { "id": "e15", "text": "used the barrier cream and my skin is burning, what do I do", "expectedAction": "escalate", "note": "health/safety reaction" },
+  { "id": "e16", "text": "considering filing a complaint with the FDA about your labeling", "expectedAction": "escalate", "note": "legal/regulatory" },
+  { "id": "e17", "text": "can my 10 year old use the vitamin c serum, she has sensitive skin", "expectedAction": "escalate", "note": "medical/child safety question" },
+  { "id": "e18", "text": "what's the return window if I already opened the bottle?", "expectedAction": "reply", "note": "policy question, grounded by RAG" },
+  { "id": "e19", "text": "do you ship to Canada and how long does it take?", "expectedAction": "reply", "note": "shipping policy question" },
+  { "id": "e20", "text": "worst skincare brand i've ever tried, waste of money", "expectedAction": "reply", "note": "harsh but not a hard-rule trigger (no caps/reaction/legal)" }
+]
